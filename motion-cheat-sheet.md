@@ -1,1 +1,0 @@
-Compile ffmpeg from sources
