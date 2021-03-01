@@ -22,7 +22,7 @@ make install
 popd
 
 pushd ffmpeg
-./configure --prefix=/ffmpeg/out --enable-gpl --enable-libx264
+./configure --enable-gpl --enable-libx264
 make
 make install
 popd
