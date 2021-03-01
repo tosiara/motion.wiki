@@ -15,7 +15,8 @@ popd
 tar xvf libmicrohttpd-0.9.72.tar.gz
 pushd libmicrohttpd-0.9.72
 ./confiure
-make make install
+make
+make install
 
 pushd ffmpeg
 ./configure --prefix=/ffmpeg/out --enable-gpl --enable-libx264
