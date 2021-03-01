@@ -1,0 +1,25 @@
+```
+wget https://ftp.gnu.org/pub/gnu/gettext/gettext-0.21.tar.gz
+wget https://sunsite.icm.edu.pl/pub/gnu/libmicrohttpd/libmicrohttpd-0.9.72.tar.gz
+git clone -b release/4.3 https://github.com/ffmpeg/ffmpeg ffmpeg
+
+tar xvf gettext-0.21.tar.gz
+pushd gettext-0.21
+./configure
+make
+make install
+popd
+
+tar xvf libmicrohttpd-0.9.72.tar.gz
+pushd libmicrohttpd-0.9.72
+./confiure
+make make install
+
+pushd ffmpeg
+apt-get install x264 libx264-dev pkg-config
+./configure --prefix=/ffmpeg/out --enable-gpl --enable-libx264
+make
+make install
+popd
+
+```
