@@ -16,7 +16,7 @@ popd
 
 tar xvf libmicrohttpd-0.9.72.tar.gz
 pushd libmicrohttpd-0.9.72
-./confiure
+./configure
 make
 make install
 
