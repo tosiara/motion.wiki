@@ -30,4 +30,6 @@ popd
 git clone https://github.com/tosiara/motion
 cd motion
 autoreconf -fiv
+CFLAGS="-O3 -std=gnu99 -march=armv7 -mtune=cortex-a9 -mfloat-abi=hard -mfpu=neon" ./configure
+make
 ```
