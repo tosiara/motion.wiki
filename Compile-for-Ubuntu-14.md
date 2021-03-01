@@ -19,6 +19,7 @@ pushd libmicrohttpd-0.9.72
 ./configure
 make
 make install
+popd
 
 pushd ffmpeg
 ./configure --prefix=/ffmpeg/out --enable-gpl --enable-libx264
