@@ -1,7 +1,7 @@
 ```
 # sudo docker run -ti arm32v7/ubuntu:trusty /bin/bash
 
-apt-get install wget x264 libx264-dev pkg-config build-essential git
+apt-get install wget x264 libx264-dev pkg-config build-essential git autoconf automake autopoint libtool libzip-dev libjpeg-dev
 
 wget https://ftp.gnu.org/pub/gnu/gettext/gettext-0.21.tar.gz
 wget https://sunsite.icm.edu.pl/pub/gnu/libmicrohttpd/libmicrohttpd-0.9.72.tar.gz
@@ -27,4 +27,7 @@ make
 make install
 popd
 
+git clone https://github.com/tosiara/motion
+cd motion
+autoreconf -fiv
 ```
