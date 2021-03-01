@@ -5,7 +5,7 @@ apt-get install wget x264 libx264-dev pkg-config build-essential git autoconf au
 
 wget https://ftp.gnu.org/pub/gnu/gettext/gettext-0.21.tar.gz
 wget https://sunsite.icm.edu.pl/pub/gnu/libmicrohttpd/libmicrohttpd-0.9.72.tar.gz
-git clone -b release/4.3 https://github.com/ffmpeg/ffmpeg ffmpeg
+git clone -b release/4.3 --depth 1 https://github.com/ffmpeg/ffmpeg ffmpeg
 
 tar xvf gettext-0.21.tar.gz
 pushd gettext-0.21
