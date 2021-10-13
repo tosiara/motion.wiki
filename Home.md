@@ -2,4 +2,6 @@
 
 [Compile on CentOS](https://github.com/tosiara/motion/wiki/CentOS-8)
 
+[Compile on Alpine](https://github.com/tosiara/motion/wiki/Alpine)
+
 [Compile on deprecated Ubuntu 14](https://github.com/tosiara/motion/wiki/Ubuntu-14)
