@@ -25,4 +25,9 @@ movie_passthrough on
 movie_codec mp4
 ```
 
-The recorded movies will be faster and there is no way to fix it from the motion side yet. But you can change the framerate using ffmpeg later.
+The recorded movies will be faster and there is no way to fix it from the motion side yet. But you can change the framerate using ffmpeg later:
+
+```
+# slow down 10x times
+ffmpeg -itsscale 10 -i /tmp/01-20220126-1203.mp4 -codec copy /tmp/01-20220126-1203-fpsfixed.mp4
+```
