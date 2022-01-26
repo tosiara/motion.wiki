@@ -6,4 +6,4 @@
 
 [Compile on deprecated Ubuntu 14](https://github.com/tosiara/motion/wiki/Ubuntu-14)
 
-[Offline processing of video files](https://github.com/tosiara/motion/wiki/offline-video-files)
+[Offline processing of video files](https://github.com/tosiara/motion/wiki/Processing-of-offline-video-files)
