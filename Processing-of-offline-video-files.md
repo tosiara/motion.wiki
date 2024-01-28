@@ -11,6 +11,8 @@ netcam_params capture_rate=250
 netcam_high_url file:///tmp/CAM09_20220121090602_584364.avi
 netcam_high_params capture_rate=250
 
+mask_file mask.pgm
+
 width 1920
 height 1080
 framerate 250
@@ -18,6 +20,8 @@ framerate 250
 # motion detection params are reduced by 10
 event_gap 6
 movie_max_time 60
+locate_motion_mode on
+threshold 10
 
 picture_output best
 movie_output on
