@@ -27,6 +27,9 @@ picture_output best
 movie_output on
 movie_passthrough on
 movie_codec mp4
+
+stream_port 8081
+
 ```
 
 The recorded movies will be faster and there is no way to fix it from the motion side yet. But you can change the framerate using ffmpeg later:
