@@ -28,6 +28,9 @@ movie_output on
 movie_passthrough on
 movie_codec mp4
 
+picture_filename %v
+movie_filename %v
+
 stream_port 8081
 
 ```
