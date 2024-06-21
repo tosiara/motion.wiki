@@ -23,6 +23,8 @@ movie_max_time 60
 locate_motion_mode on
 threshold 10
 
+timelapse_interval 0
+
 picture_output best
 movie_output on
 movie_passthrough on
