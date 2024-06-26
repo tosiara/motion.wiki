@@ -8,9 +8,6 @@ The most efficient config so far found is:
 netcam_url file:///tmp/CAM09_20220121090602_584364.avi
 netcam_params capture_rate=250
 
-netcam_high_url file:///tmp/CAM09_20220121090602_584364.avi
-netcam_high_params capture_rate=250
-
 mask_file mask.pgm
 
 width 1920
@@ -42,4 +39,22 @@ The recorded movies will be faster and there is no way to fix it from the motion
 ```
 # slow down 10x times
 ffmpeg -itsscale 10 -i /tmp/01-20220126-1203.mp4 -codec copy /tmp/01-20220126-1203-fpsfixed.mp4
+```
+
+If you don't want to concatenate video files for processing, you can process them in batch mode using this script:
+
+```
+#!/bin/bash
+
+CONF="/home/motion/motion-file.conf"
+MOTION="/home/motion/src/motion"
+
+for input_file in *.avi
+do
+    input_file_safe=`echo $input_file | tr '/' '_'`
+    sed -i "s@netcam_url file://.*@netcam_url file://$input_file@g" "$CONF"
+    sed -i "s@picture_filename .*@picture_filename $input_file_safe-%v@g" "$CONF"
+    sed -i "s@movie_filename .*@movie_filename $input_file_safe-%v@g" "$CONF"
+    $MOTION -c "$CONF" -d 9 -n
+done
 ```
