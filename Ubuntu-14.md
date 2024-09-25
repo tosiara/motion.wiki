@@ -1,6 +1,7 @@
 ```
 # sudo docker run -ti arm32v7/ubuntu:trusty /bin/bash
 
+apt-get update
 apt-get install wget x264 libx264-dev pkg-config build-essential git autoconf automake autopoint libtool libzip-dev libjpeg-dev
 
 wget https://ftp.gnu.org/pub/gnu/gettext/gettext-0.21.tar.gz
